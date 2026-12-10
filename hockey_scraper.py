@@ -1,13 +1,3 @@
-"""
-Level 14 Assignment - IS 303
-Hockey Team Statistics Scraper
-
-Collects historical hockey team statistics from
-https://www.scrapethissite.com/pages/forms/ across every page,
-stores each team-season as a TeamSeason object, prints a summary,
-and saves the results to hockey_team_statistics.csv.
-"""
-
 import requests
 from bs4 import BeautifulSoup
 import pandas as pd
